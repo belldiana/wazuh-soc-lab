@@ -1,7 +1,7 @@
 # Laboratório SIEM com Wazuh: detecção de força bruta SSH
 
 Laboratório pessoal para praticar o trabalho de um analista SOC Tier 1:
-monitorar um ambiente, analisar um alerta e redigir um relatório de escalonamento.
+monitorar um ambiente, analisar um alerta e redigir um relatório de triagem.
 
 ## Arquitetura
 
@@ -16,7 +16,7 @@ monitorar um ambiente, analisar um alerta e redigir um relatório de escalonamen
 1. Instalação do Wazuh manager e do agente
 2. Simulação de tentativas de login SSH com um usuário inexistente
 3. Análise do alerta gerado (regra 5712, nível 10, MITRE T1110)
-4. Relatório de escalonamento: [relatorio-escalonamento.md](relatorio-escalonamento.md)
+4. Relatório de triagem: [relatorio-triagem.md](relatorio-triagem.md)
 
 ## Resultado
 
