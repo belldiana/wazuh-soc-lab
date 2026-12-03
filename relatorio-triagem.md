@@ -30,10 +30,16 @@ com um usuário que não existe no sistema (`falso`).
 - A regra 5712 dispara por frequência (várias falhas em uma janela de tempo).
   Uma única tentativa com usuário inexistente geraria a regra 5710.
 
-![Campos do alerta](evidencias/03-campos-alerta.png)
+![Alerta na lista de eventos](02-lista-eventos.png)
+
+*Alerta 5712 do agente soc-lab-server no Threat Hunting.*
+
+![Campos do alerta](03-campos-alerta.png)
+
 *Campos do alerta: agente, IP de origem, usuário e log completo.*
 
-![Frequência e MITRE](evidencias/04-frequencia-mitre.png)
+![Frequência e MITRE](04-frequencia-mitre.png)
+
 *`rule.frequency: 8`, `rule.mitre.id: T1110` e o histórico em `previous_output`.*
 
 ## RISCO
